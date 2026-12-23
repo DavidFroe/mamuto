@@ -40,3 +40,8 @@ keine Namen, Ports oder Karten im Code, alles aus einer Konfiguration.
 ## Beobachtbarkeit
 - Statistik je Set (Ladezeiten, Wartezeiten, Treffer), `GET /queue`, Planer-Schattenlog.
 - Strom-/Energie-Zuordnung je Anfrage (Header-Konvention).
+
+## Engines und Quellen (siehe `docs/ENGINES.md`)
+- Adapter für llama.cpp, Ollama, vLLM, SGLang, TGI, Strata u. a.; Hugging Face als Modellquelle (`hf:org/name`).
+- `mamuto install <engine>` holt Engines aus ihren GitHub-Repositories (verlinkt, versioniert); viele Schnittstellen nach vorn
+  (OpenAI, Ollama-API) und nach hinten (je Engine ein Adapter).

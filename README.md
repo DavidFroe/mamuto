@@ -14,7 +14,7 @@ when it is really overloaded.
   gateways and model registries keep no state about it.
 - **Pure decision core.** `mamuto/planer.py` has no GPU, no network and no clock access
   (time is passed in). Given the current state and a request it returns a decision:
-  `send | load | swap | wait | timeout | error`. Easy to test and to simulate (`tests/`).
+  `send | load | swap | wait | timeout | error`. Easy to test and to simulate (`tests/`); engine adapters (llama.cpp, Ollama, vLLM, Strata, ...) and Hugging Face as model source are planned (`docs/ENGINES.md`).
 - **Families and variants.** A request names a family (e.g. a 97K-context and a 256K-context
   build of one model). An already loaded variant with a free slot is used, even a bigger one.
   Nothing is swapped just to shrink; if a load is needed anyway, the smallest fitting variant wins.
